@@ -139,7 +139,7 @@ species captured, ordered by the count:
 SELECT species_id, COUNT(*)
 FROM surveys
 GROUP BY species_id
-ORDER BY COUNT(species_id);
+ORDER BY COUNT(*);
 ```
 
 ## Aliases
